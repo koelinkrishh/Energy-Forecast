@@ -16,3 +16,18 @@ logs/
 
 # Virtual environments
 .venv
+<<<<<<< HEAD
+
+## Reference files
+notebooks/Reference
+
+## Data files
+data/
+
+# Environment file
+.env
+
+# Local storage bucket for fallback
+bucket
+=======
+>>>>>>> origin/main

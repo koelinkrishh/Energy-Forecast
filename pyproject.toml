@@ -5,14 +5,37 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+<<<<<<< HEAD
+    "boruta>=0.4.3",
+    "dagshub>=0.7.0",
+    "display>=1.0.0",
+    "dvc[gcs]>=3.67.1",
+    "fastapi>=0.138.0",
+    "holidays>=0.99",
+    "ipykernel>=7.3.0",
+    "kagglehub>=1.0.2",
+    "matplotlib>=3.11.0",
+    "mime>=0.1.0",
+    "mlflow>=3.14.0",
+    "nbformat>=5.10.4",
+=======
     "dagshub>=0.7.0",
     "fastapi>=0.138.0",
     "mlflow>=3.14.0",
+>>>>>>> origin/main
     "numpy>=2.5.0",
     "pandas>=2.3.3",
     "parquet>=1.3.1",
     "plotly>=6.8.0",
     "scikit-learn>=1.9.0",
+<<<<<<< HEAD
+    "seaborn>=0.13.2",
     "statsmodels>=0.14.6",
     "streamlit>=1.58.0",
+    "uvicorn>=0.49.0",
+    "xgboost>=3.3.0",
+=======
+    "statsmodels>=0.14.6",
+    "streamlit>=1.58.0",
+>>>>>>> origin/main
 ]

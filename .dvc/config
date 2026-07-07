@@ -1,4 +1,12 @@
 [core]
+<<<<<<< HEAD
+    remote = local_fallback
+['remote "local_remote"']
+    url = /temp/dvc_storage
+['remote "local_fallback"']
+    url = /bucket
+=======
     remote = local_remote
 ['remote "local_remote"']
     url = /temp/dvc_storage
+>>>>>>> origin/main
